@@ -35,6 +35,7 @@ func main() {
 	fmt.Println(h)
 
 	e.GET("/:code", h.CodeHandler)
+	e.GET("/:code/stats", h.CodeStatHandler)
 
 	e.GET("/", func(c *echo.Context) error {
 		return c.String(http.StatusOK, "Hello, World!")
